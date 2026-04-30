@@ -78,11 +78,11 @@ export function hasErrors(errors: ExpenseErrors): boolean {
 }
 
 export function expensesToCSV(expenses: Expense[]): string {
-  const header = ["Date", "Amount", "Category", "Description"];
+  const header = ["Date", "Category", "Amount", "Description"];
   const rows = expenses.map((e) => [
     e.date,
-    e.amount.toFixed(2),
     e.category,
+    e.amount.toFixed(2),
     e.description,
   ]);
   const escape = (v: string) => {

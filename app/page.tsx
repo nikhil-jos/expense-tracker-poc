@@ -11,6 +11,7 @@ import { useState } from "react";
 import { Modal } from "@/components/Modal";
 import { ExpenseForm } from "@/components/ExpenseForm";
 import type { Expense } from "@/lib/types";
+import { downloadCSV, expensesToCSV, todayISO } from "@/lib/utils";
 
 export default function DashboardPage() {
   const { expenses, loaded, update, remove } = useExpenses();
@@ -32,26 +33,56 @@ export default function DashboardPage() {
             Your spending at a glance.
           </p>
         </div>
-        <Link
-          href="/expenses"
-          className="inline-flex items-center gap-1.5 rounded-md bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-soft hover:bg-brand-700"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className="h-4 w-4"
-            aria-hidden="true"
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              if (expenses.length === 0) {
+                show("No expenses to export", "error");
+                return;
+              }
+              downloadCSV(`expenses-${todayISO()}.csv`, expensesToCSV(expenses));
+            }}
+            className="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-soft hover:bg-slate-50"
           >
-            <path d="M12 5v14" />
-            <path d="M5 12h14" />
-          </svg>
-          New expense
-        </Link>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="h-4 w-4"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Export Data
+          </button>
+          <Link
+            href="/expenses"
+            className="inline-flex items-center gap-1.5 rounded-md bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-soft hover:bg-brand-700"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="h-4 w-4"
+              aria-hidden="true"
+            >
+              <path d="M12 5v14" />
+              <path d="M5 12h14" />
+            </svg>
+            New expense
+          </Link>
+        </div>
       </header>
 
       {!loaded ? (
