@@ -1,4 +1,77 @@
-MIT License
+================================================================================
+PROOF-OF-CONCEPT NOTICE
+================================================================================
+
+This repository is a PERSONAL, NON-COMMERCIAL PROOF OF CONCEPT created solely
+for the purpose of EXPERIMENTATION AND LEARNING — specifically, to explore
+and evaluate the capabilities of AI coding assistants (including, but not
+limited to, Anthropic's Claude). It is NOT a product, NOT a service, and is
+NOT intended for any real-world, production, commercial, regulated, or
+mission-critical use.
+
+The author makes NO REPRESENTATIONS and NO WARRANTIES of any kind regarding
+this code, including (without limitation) its correctness, security,
+reliability, performance, accuracy, completeness, accessibility, fitness for
+any particular purpose, non-infringement, or compliance with any law or
+regulation. This code has NOT been audited, reviewed, certified, or
+validated by any qualified professional or third party.
+
+Specifically, and without limiting the foregoing:
+
+  * This software is NOT financial software, NOT accounting software, NOT
+    tax software, NOT investment advice, and NOT a substitute for any of
+    the foregoing. It must NOT be used to manage, store, process, or rely
+    upon any real, personal, sensitive, confidential, regulated, or
+    financial data of any kind.
+
+  * Any data, calculation, output, chart, export, integration, or behavior
+    produced by this software may be INACCURATE, INCOMPLETE, MISLEADING,
+    SIMULATED, or otherwise incorrect, and MUST NOT be relied upon for any
+    decision of any kind.
+
+  * Any references to third-party services, integrations, brands, logos,
+    or platforms (including, without limitation, cloud storage, document
+    services, messaging platforms, or productivity tools) are illustrative,
+    SIMULATED, and/or for demonstration only. There is no real connection
+    to, partnership with, sponsorship by, endorsement from, or data flow
+    to any such third party. All trademarks remain the property of their
+    respective owners.
+
+  * The author does NOT collect, transmit, process, or store user data
+    through this code. This software has no backend operated by the author.
+    Any user who runs, deploys, modifies, forks, or distributes this code
+    is solely and exclusively responsible for any data they handle and for
+    compliance with all applicable laws (including, without limitation,
+    privacy, data-protection, consumer-protection, financial-services,
+    securities, tax, anti-fraud, anti-money-laundering, export-control,
+    sanctions, and intellectual-property laws).
+
+  * This project is a personal side-project of the author and is NOT
+    affiliated with, endorsed by, sponsored by, or representative of any
+    employer, client, or organization (past, present, or future) of the
+    author. No view expressed in this code is the view of any such entity.
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, the author DISCLAIMS
+AND SHALL HAVE NO LIABILITY WHATSOEVER — whether in contract, tort
+(including negligence), strict liability, statute, or otherwise — for any
+loss, damage, cost, expense, claim, fine, penalty, regulatory action, or
+liability of any kind (including, without limitation, direct, indirect,
+incidental, special, consequential, exemplary, punitive, financial, legal,
+reputational, criminal, civil, regulatory, or tax-related loss or damage,
+or loss of data, profits, revenue, goodwill, or business) arising out of,
+relating to, or in connection with this software, its use, its inability
+to be used, any decision made in reliance on it, any output produced by
+it, any modification or fork of it, or any third-party service it
+references or interacts with. USE OF THIS SOFTWARE IS ENTIRELY AT YOUR
+OWN RISK.
+
+By cloning, downloading, running, copying, modifying, forking, deploying,
+or otherwise using this code, you acknowledge that you have read,
+understood, and agreed to this notice.
+
+================================================================================
+MIT LICENSE
+================================================================================
 
 Copyright (c) 2026 Nikhil Joshi
 
@@ -9,8 +82,9 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The above copyright notice, this permission notice, and the PROOF-OF-CONCEPT
+NOTICE above shall be included in all copies or substantial portions of the
+Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
